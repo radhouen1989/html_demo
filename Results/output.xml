@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.12.3 on win32)" generated="2026-02-07T01:28:55.801955" rpa="false" schemaversion="5">
+<suite id="s1" name="ElseIf" source="C:\Users\radhouen.abdelwahed\Developement\robot scripts\html-demo\tests\ElseIf.robot">
+<test id="s1-t1" name="Testing a true If statement" line="10">
+<kw name="Run Keyword If" owner="BuiltIn">
+<kw name="keyword 1">
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-07T01:28:55.937694" level="INFO">I'm keyword 1</msg>
+<arg>I'm keyword 1</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-07T01:28:55.937694" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2026-02-07T01:28:55.931933" elapsed="0.005761"/>
+</kw>
+<arg>${MY_VALUE} &gt; 50</arg>
+<arg>Keyword 1</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-02-07T01:28:55.931933" elapsed="0.005761"/>
+</kw>
+<status status="PASS" start="2026-02-07T01:28:55.931933" elapsed="0.005761"/>
+</test>
+<test id="s1-t2" name=" Testing a false If statement" line="13">
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>${MY_VALUE} &gt; 200</arg>
+<arg>Keyword 1</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-02-07T01:28:55.937694" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2026-02-07T01:28:55.937694" elapsed="0.000000"/>
+</test>
+<test id="s1-t3" name=" Testing a false If/Else statement" line="16">
+<kw name="Run Keyword If" owner="BuiltIn">
+<kw name="keyword 2">
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-07T01:28:55.947736" level="INFO">I'm keyword 2</msg>
+<arg>I'm keyword 2</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-07T01:28:55.937694" elapsed="0.010042"/>
+</kw>
+<status status="PASS" start="2026-02-07T01:28:55.937694" elapsed="0.010042"/>
+</kw>
+<arg>${MY_VALUE} &gt; 200</arg>
+<arg>Keyword 1</arg>
+<arg>ELSE</arg>
+<arg>keyword 2</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-02-07T01:28:55.937694" elapsed="0.010042"/>
+</kw>
+<status status="PASS" start="2026-02-07T01:28:55.937694" elapsed="0.010042"/>
+</test>
+<test id="s1-t4" name="Testing a false If/Else If/Else statement" line="20">
+<kw name="Run Keyword If" owner="BuiltIn">
+<kw name="keyword 3">
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-07T01:28:55.955419" level="INFO">I'm keyword 3</msg>
+<arg>I'm keyword 3</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-07T01:28:55.947736" elapsed="0.007683"/>
+</kw>
+<status status="PASS" start="2026-02-07T01:28:55.947736" elapsed="0.007683"/>
+</kw>
+<arg>${MY_VALUE} &gt; 200</arg>
+<arg>Keyword 1</arg>
+<arg>ELSE IF</arg>
+<arg>${MY_VALUE} == 10</arg>
+<arg>keyword 2</arg>
+<arg>ELSE</arg>
+<arg>keyword 3</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-02-07T01:28:55.947736" elapsed="0.007683"/>
+</kw>
+<status status="PASS" start="2026-02-07T01:28:55.947736" elapsed="0.007683"/>
+</test>
+<status status="PASS" start="2026-02-07T01:28:55.807882" elapsed="0.150033"/>
+</suite>
+<statistics>
+<total>
+<stat pass="4" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="ElseIf" id="s1" pass="4" fail="0" skip="0">ElseIf</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
